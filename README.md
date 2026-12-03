@@ -1,6 +1,6 @@
 # FootballPricer Polymarket & MCP Probability Oracle Quickstart
 
-[![FootballPricer Probability Oracle MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.footballpricer/football-pricer-probability-oracle/badges/score.svg)](https://glama.ai/mcp/connectors/com.footballpricer/football-pricer-probability-oracle)
+[![FootballPricer Probability Oracle MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.footballpricer.www/oracle/badges/score.svg)](https://glama.ai/mcp/connectors/com.footballpricer.www/oracle)
 
 Zero-dependency Python 3 client and Remote MCP configuration kit for the **FootballPricer Calibrated Probability Oracle** (<https://www.footballpricer.com>).
 
@@ -90,6 +90,15 @@ Add `--json` to any command to output raw JSON for downstream trading or researc
 | `reprice_live_odds` (`quote_only` / `reanchor_market`) | `1` | Deterministic `<10ms` live Polymarket / sportsbook repricing |
 | `get_match_pricing` (cache hit) | `5` | Full 1X2, Asian Handicap, O/U, BTTS, Kelly ladder |
 | `get_match_pricing` (`allowFreshRun=true`) | `50` | On-demand async deep forecast (auto-refunded on failure) |
+
+---
+
+## FootballPricer Web Platform & Free Quant Tools
+
+- **[FootballPricer](https://www.footballpricer.com/)** — Live 11-league match pricing, Dixon-Coles probabilities, and Confirmed-XI updates
+- **[Remote MCP & AI Agent Hub](https://www.footballpricer.com/ai)** — Connect Claude, Cursor, ChatGPT, or Python bots via Streamable HTTP MCP
+- **[No-Vig Power Devig & +EV Calculator](https://www.footballpricer.com/tools/devig)** · **[CLV Calculator](https://www.footballpricer.com/tools/clv)** · **[Club Compare Simulator](https://www.footballpricer.com/compare)**
+- **[Audited Public Track Record](https://www.footballpricer.com/track-record)** — Settled Brier Score, CLV%, and flat ROI ledger
 
 ---
 
